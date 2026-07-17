@@ -1,0 +1,9 @@
+[project]
+name = "official-doc-insight"
+version = "0.1.0"
+description = "官方发文深度解读系统：基于 CrewAI 的多智能体话语拆解与决策洞察"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai[litellm]>=1.15.2",
+]
